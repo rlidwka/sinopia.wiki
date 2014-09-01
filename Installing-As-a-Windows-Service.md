@@ -1,16 +1,14 @@
-Based upon instructions found at: http://asysadmin.tumblr.com/post/32941224574/running-nginx-on-windows-as-a-service
-
-These instructions gave me a fully working sinopia service installation:
+Loosely based upon the instructions found [here](http://asysadmin.tumblr.com/post/32941224574/running-nginx-on-windows-as-a-service).  I crafted the following and it provided me with a fully working sinopia service installation:
 
 * Create a directory for sinopia 
     * ``mkdir c:\sinopi``
     * ``cd c:\sinopia``
 * Install sinopia locally (I ran into npm issues with global installs)
     * ``npm install sinopia``
-* Create your config.yaml file in this location (c:\sinopia\config.yaml)
+* Create your config.yaml file in this location (``c:\sinopia\config.yaml``)
 * Download [WinSW](http://download.java.net/maven/2/com/sun/winsw/winsw/)
-    * Place the executable (e.g. winsw-1.9-bin.exe) into this folder (c:\sinopia) and name it 'sinopia-winsw.exe'
-* Create a configuration file in c:\sinopia, named 'sinopia-winsw.xml' with the following configuration
+    * Place the executable (e.g. ``winsw-1.9-bin.exe``) into this folder (``c:\sinopia``) and rename it to ``sinopia-winsw.exe``
+* Create a configuration file in ``c:\sinopia``, named ``sinopia-winsw.xml`` with the following configuration
 ```xml
 <service>
   <id>sinopia</id>
