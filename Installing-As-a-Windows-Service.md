@@ -3,14 +3,15 @@ Based upon instructions found at: http://asysadmin.tumblr.com/post/32941224574/r
 These instructions gave me a fully working sinopia service installation:
 
 * Create a directory for sinopia 
-** mkdir c:\sinopia
-** cd c:\sinopia
+    * ``mkdir c:\sinopi``
+    * ``cd c:\sinopia``
 * Install sinopia locally (I ran into npm issues with global installs)
-** npm install sinopia
+    * ``npm install sinopia``
+* Create your config.yaml file in this location (c:\sinopia\config.yaml)
 * Download [WinSW](http://download.java.net/maven/2/com/sun/winsw/winsw/)
-** Create your config.yaml file in this location (c:\sinopia\config.yaml)
-** Place the executable (e.g. winsw-1.9-bin.exe) into this folder (c:\sinopia) and name it 'sinopia-winsw.exe'
+    * Place the executable (e.g. winsw-1.9-bin.exe) into this folder (c:\sinopia) and name it 'sinopia-winsw.exe'
 * Create a configuration file in c:\sinopia, named 'sinopia-winsw.xml' with the following configuration
+```xml
 <service>
   <id>sinopia</id>
   <name>sinopia</name>
@@ -20,10 +21,11 @@ These instructions gave me a fully working sinopia service installation:
   <logmode>roll</logmode>
   <workingdirectory>c:\sinopia\</workingdirectory>
 </service>
+```
 * Install your service
-** cd c:\sinopia
-** sinopia-winsw.exe install
-
-Now all that is needed is to start the service (this can be done through the sinopia-winsw.exe start command or through the task manager as normal)
+    * ``cd c:\sinopia``
+    * ``sinopia-winsw.exe install``
+* Start your service
+    * ``sinopia-winsw.exe start``
 
 Some of the above config is more verbose than I had expected, it appears as though 'workingdirectory' is ignored, but other than that, this works for me and allows my sinopia instance to persist between restarts of the server, and also restart itself should there be any crashes of the sinopia process.
