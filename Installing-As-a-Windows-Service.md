@@ -1,7 +1,7 @@
 Loosely based upon the instructions found [here](http://asysadmin.tumblr.com/post/32941224574/running-nginx-on-windows-as-a-service).  I crafted the following and it provided me with a fully working sinopia service installation:
 
 * Create a directory for sinopia 
-    * ``mkdir c:\sinopi``
+    * ``mkdir c:\sinopia``
     * ``cd c:\sinopia``
 * Install sinopia locally (I ran into npm issues with global installs)
     * ``npm install sinopia``
