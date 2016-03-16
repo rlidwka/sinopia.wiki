@@ -5,7 +5,8 @@ Apache and mod_proxy should no decode/encode slashes and leave them as they are:
       ProxyPass /npm http://127.0.0.1:4873 nocanon
       ProxyPassReverse /npm http://127.0.0.1:4873
     </VirtualHost>
-# Nginx (by https://github.com/rlidwka/sinopia/issues/380)
+# Nginx
+(by https://github.com/rlidwka/sinopia/issues/380)
     server {
       listen 80 default_server;
       location /sinopia/ {
