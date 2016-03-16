@@ -1,5 +1,5 @@
 # Apache
-Apache and mod_proxy should no decode/encode slashes and leave them as they are:
+Apache and mod_proxy should not decode/encode slashes and leave them as they are:
 
     <VirtualHost *:80>
       AllowEncodedSlashes NoDecode
