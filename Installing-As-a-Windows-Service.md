@@ -23,7 +23,6 @@ Loosely based upon the instructions found [here](http://asysadmin.tumblr.com/pos
         * Start the service `sc start sinopia`
 
     * ## Using WinSW
-        * As of 2015-10-27, WinSW is no longer available at the below location.  Please follow the Using NSSM instructions above.
         * Download [WinSW](http://repo.jenkins-ci.org/releases/com/sun/winsw/winsw/)
             * Place the executable (e.g. `winsw-1.19-bin.exe`) into this folder (`c:\sinopia`) and rename it to `sinopia-winsw.exe`
         * Create a configuration file in `c:\sinopia`, named `sinopia-winsw.xml` with the following configuration
