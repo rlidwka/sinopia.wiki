@@ -8,7 +8,6 @@ Loosely based upon the instructions found [here](http://asysadmin.tumblr.com/pos
 3. Create your config.yaml file in this location (`c:\sinopia\config.yaml`)
 4. Windows Service Setup
     * ## Using NSSM:
-        _ALTERNATIVE METHOD_:  (WinSW package was missing when I tried to download it)
         * Download [NSSM](https://www.nssm.cc/download/) and extract
         * Open an administrative command
         * Browse to the nssm extract location
@@ -25,8 +24,8 @@ Loosely based upon the instructions found [here](http://asysadmin.tumblr.com/pos
 
     * ## Using WinSW
         * As of 2015-10-27, WinSW is no longer available at the below location.  Please follow the Using NSSM instructions above.
-        * Download [WinSW](http://download.java.net/maven/2/com/sun/winsw/winsw/)
-            * Place the executable (e.g. `winsw-1.9-bin.exe`) into this folder (`c:\sinopia`) and rename it to `sinopia-winsw.exe`
+        * Download [WinSW](http://repo.jenkins-ci.org/releases/com/sun/winsw/winsw/)
+            * Place the executable (e.g. `winsw-1.19-bin.exe`) into this folder (`c:\sinopia`) and rename it to `sinopia-winsw.exe`
         * Create a configuration file in `c:\sinopia`, named `sinopia-winsw.xml` with the following configuration
 `xml
 <service>
