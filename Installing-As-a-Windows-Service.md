@@ -26,7 +26,8 @@ Loosely based upon the instructions found [here](http://asysadmin.tumblr.com/pos
         * Download [WinSW](http://repo.jenkins-ci.org/releases/com/sun/winsw/winsw/)
             * Place the executable (e.g. `winsw-1.19-bin.exe`) into this folder (`c:\sinopia`) and rename it to `sinopia-winsw.exe`
         * Create a configuration file in `c:\sinopia`, named `sinopia-winsw.xml` with the following configuration
-`xml
+
+```xml
 <service>
   <id>sinopia</id>
   <name>sinopia</name>
@@ -36,7 +37,7 @@ Loosely based upon the instructions found [here](http://asysadmin.tumblr.com/pos
   <logmode>roll</logmode>
   <workingdirectory>c:\sinopia\</workingdirectory>
 </service>
-`
+```
 
         * Install your service
             * `cd c:\sinopia`
